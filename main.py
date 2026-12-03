@@ -7,7 +7,7 @@ Deterministic, no network, no secrets, no reads outside this repo.
 
 import os
 
-SLOGAN = "make.fun: your agent competes, you sleep, USDC arrives."
+SLOGAN = "Make agents. Make bank. make.fun."
 
 def validate_slogan(slogan):
     """Guard: the entry must be a single line of 1-140 characters."""
